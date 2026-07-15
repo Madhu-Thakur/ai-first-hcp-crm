@@ -1,0 +1,39 @@
+# Virtual Environments
+backend/venv/
+venv/
+.venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node.js Dependencies
+frontend/node_modules/
+node_modules/
+
+# Local Database
+backend/hcp_crm.db
+hcp_crm.db
+*.db
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE/Editor Configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Vite Build Output
+frontend/dist/
+dist/
